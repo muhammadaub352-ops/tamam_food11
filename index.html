@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="js/react.production.min.js"></script>
+<script src="js/react-dom.production.min.js"></script>
+<script>window.__resources = {"dragon": "images/dragon.jpg", "pep": "images/pep.jpg", "set_berega": "images/set_berega.jpg", "set_prazdnik": "images/set_prazdnik.jpg", "mint": "images/mint.jpg", "lemonade": "images/lemonade.jpg", "baklava": "images/baklava.jpg", "icecream": "images/icecream.jpg", "phil": "images/phil.jpg", "baked": "images/baked.jpg", "medovik": "images/medovik.jpg", "tempura": "images/tempura.jpg", "marg": "images/marg.jpg", "cali": "images/cali.jpg", "fresh": "images/fresh.jpg", "cheese": "images/cheese.jpg", "set_tempura": "images/set_tempura.jpg", "veg": "images/veg.jpg", "set_vostorg": "images/set_vostorg.jpg", "bbq": "images/bbq.jpg", "meat": "images/meat.jpg", "vegpizza": "images/vegpizza.jpg"};</script>
+<script src="js/dc-runtime.js"></script>
+</head>
+<body>
+
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<style>/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-8.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-3.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-8.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-3.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-8.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/font-3.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/font-7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/font-6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/font-1.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/font-5.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/font-2.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/font-9.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/font-7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/font-6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/font-1.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/font-5.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/font-2.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/font-9.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/font-7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/font-6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/font-1.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/font-5.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/font-2.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/font-9.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/font-7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/font-6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/font-1.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/font-5.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/font-2.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/font-9.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/font-7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/font-6.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/font-1.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/font-5.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/font-2.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/font-9.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:#F4F3F0;color:#17181C;font-family:'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  ::selection{background:#FF5A22;color:#fff}
+  image-slot{display:block}
+  input,select,textarea,button{font-family:inherit}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:#FF5A22 !important}
+  @keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+  .disp{font-family:'Bricolage Grotesque',system-ui,sans-serif}
+
+  /* ---- Mobile / tablet header fix ---- */
+  @media (max-width: 680px) {
+    .tf-header-row{flex-wrap:wrap;row-gap:8px;padding:12px 16px !important}
+    .tf-nav{order:3;width:100%;margin-left:0 !important;justify-content:center !important;gap:2px !important}
+    .tf-nav button{padding:7px 9px !important;font-size:13px !important}
+    .tf-cart{order:2;margin-left:auto !important;padding:9px 14px !important;font-size:13px !important}
+  }
+  @media (max-width: 380px) {
+    .tf-nav button{padding:6px 7px !important;font-size:12px !important}
+  }
+</style>
+</helmet>
+
+<div style="min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden">
+
+<header style="position:sticky;top:0;z-index:60;background:rgba(23,24,28,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)">
+  <div class="tf-header-row" style="max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:20px">
+    <button onclick="{{ goHome }}" style="display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;padding:0">
+      <img src="images/logo.png" alt="тамам food" style="width:46px;height:46px;border-radius:12px;object-fit:cover;display:block">
+      <span style="display:flex;flex-direction:column;align-items:flex-start;line-height:1">
+        <span class="disp" style="font-weight:800;font-size:20px;color:#fff;letter-spacing:.2px">тамам<span style="color:#FF5A22">food</span></span>
+        <span style="font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#8b8f98;font-weight:700;margin-top:3px">halal · sushi &amp; pizza</span>
+      </span>
+    </button>
+
+    <nav class="tf-nav" style="display:flex;gap:2px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end">
+      <button onclick="{{ goHome }}" style="{{ navHomeStyle }}" style-hover="color:#fff">Главная</button>
+      <button onclick="{{ goMenu }}" style="{{ navMenuStyle }}" style-hover="color:#fff">Меню</button>
+      <button onclick="{{ goBooking }}" style="{{ navBookingStyle }}" style-hover="color:#fff">Бронь</button>
+      <button onclick="{{ goContacts }}" style="{{ navContactsStyle }}" style-hover="color:#fff">Контакты</button>
+    </nav>
+
+    <button class="tf-cart" onclick="{{ goDelivery }}" style="position:relative;display:flex;align-items:center;gap:9px;background:#FF5A22;color:#fff;border:none;padding:11px 18px;border-radius:12px;cursor:pointer;font-weight:800;font-size:14px;white-space:nowrap" style-hover="background:#e84a12">
+      <span>Корзина</span>
+      <sc-if value="{{ hasCart }}" hint-placeholder-val="{{ false }}">
+        <span style="min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:rgba(0,0,0,.28);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800">{{ cartCount }}</span>
+      </sc-if>
+    </button>
+  </div>
+</header>
+
+<main style="flex:1">
+
+<!-- ===================== HOME ===================== -->
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<div>
+  <!-- HERO (dark) -->
+  <section style="position:relative;background:#17181C;color:#fff;padding-bottom:70px">
+    <div style="position:absolute;inset:0;background-image:radial-gradient(circle at 78% 22%,rgba(255,90,34,.16),transparent 42%);pointer-events:none"></div>
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(30px,5vw,70px) 24px clamp(20px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:clamp(28px,4vw,56px);align-items:center;position:relative">
+      <div>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22;background:rgba(255,90,34,.13);padding:8px 15px;border-radius:40px">● 100% халяль · честная кухня</span>
+        <h1 class="disp" style="font-weight:800;font-size:clamp(44px,6.4vw,82px);line-height:.98;margin:22px 0 0;letter-spacing:-1.5px">Роллы и пицца<br>в <span style="color:#FF5A22">тамам</span> food</h1>
+        <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:#a7abb3;max-width:46ch;margin:22px 0 0">Свежая рыба каждое утро, тесто и соусы своими руками. Готовим быстро и доставляем горячим по всему городу за 60 минут.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px">
+          <button onclick="{{ goMenu }}" style="background:#FF5A22;color:#fff;border:none;padding:16px 30px;border-radius:14px;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 14px 30px -12px rgba(255,90,34,.8)" style-hover="background:#e84a12">Смотреть меню →</button>
+          <button onclick="{{ goBooking }}" style="background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18);padding:16px 30px;border-radius:14px;font-weight:800;font-size:16px;cursor:pointer" style-hover="background:rgba(255,255,255,.14)">Забронировать стол</button>
+        </div>
+        <div style="display:flex;gap:36px;margin-top:42px;flex-wrap:wrap">
+          <div><div class="disp" style="font-weight:800;font-size:32px;color:#fff">7 лет</div><div style="font-size:13px;color:#8b8f98;font-weight:600;margin-top:2px">кормим город</div></div>
+          <div><div class="disp" style="font-weight:800;font-size:32px;color:#fff">60 мин</div><div style="font-size:13px;color:#8b8f98;font-weight:600;margin-top:2px">средняя доставка</div></div>
+          <div><div class="disp" style="font-weight:800;font-size:32px;color:#FF5A22">4.9 ★</div><div style="font-size:13px;color:#8b8f98;font-weight:600;margin-top:2px">рейтинг гостей</div></div>
+        </div>
+      </div>
+      <div style="position:relative">
+        <img src="images/set_prazdnik.jpg" alt="Роллы тамам" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:26px;box-shadow:0 40px 70px -30px rgba(0,0,0,.7)">
+      </div>
+    </div>
+    <!-- torn brush edge -->
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none" style="position:absolute;left:0;bottom:-1px;width:100%;height:56px;display:block">
+      <path fill="#F4F3F0" d="M0,54 C40,40 78,64 120,52 C170,38 210,66 262,54 C312,42 352,68 404,55 C456,42 498,66 552,54 C606,42 648,68 702,54 C756,40 798,66 852,53 C906,40 948,66 1002,54 C1058,42 1098,68 1152,54 C1206,40 1248,66 1302,53 C1352,42 1398,64 1440,52 L1440,70 L0,70 Z"></path>
+    </svg>
+  </section>
+
+  <!-- VALUE PROPS (light) -->
+  <section style="max-width:1240px;margin:0 auto;padding:34px 24px 10px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px">
+      <sc-for list="{{ valueProps }}" as="vp" hint-placeholder-count="4">
+        <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:20px;padding:24px;box-shadow:0 10px 30px -22px rgba(0,0,0,.4)">
+          <div style="width:48px;height:48px;border-radius:14px;background:#FFF0EA;display:grid;place-items:center;font-size:24px">{{ vp.icon }}</div>
+          <div style="font-weight:800;font-size:16px;margin-top:14px">{{ vp.title }}</div>
+          <div style="font-size:13.5px;color:#6b6f76;line-height:1.55;margin-top:5px">{{ vp.text }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- FEATURED (light) -->
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(34px,5vw,60px) 24px 20px">
+    <div style="text-align:center;max-width:640px;margin:0 auto 30px">
+      <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Хиты кухни</span>
+      <h2 class="disp" style="font-weight:800;font-size:clamp(30px,4.4vw,48px);margin:10px 0 0;letter-spacing:-1px">Гости заказывают чаще всего</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px">
+      <sc-for list="{{ featured }}" as="f" hint-placeholder-count="3">
+        <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:24px;overflow:hidden;display:flex;flex-direction:column" style-hover="box-shadow:0 24px 44px -22px rgba(0,0,0,.4)">
+          <div style="position:relative">
+            <img src="{{ f.img }}" alt="{{ f.name }}" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#ece9e3">
+            <span style="position:absolute;top:12px;left:12px;background:#17181C;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:6px 11px;border-radius:30px">{{ f.tag }}</span>
+          </div>
+          <div style="padding:20px;display:flex;flex-direction:column;flex:1">
+            <div style="font-weight:800;font-size:18px">{{ f.name }}</div>
+            <div style="font-size:13.5px;color:#6b6f76;line-height:1.5;margin-top:5px;flex:1">{{ f.desc }}</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-top:18px">
+              <span class="disp" style="font-weight:800;font-size:24px">{{ f.priceStr }}</span>
+              <button onclick="{{ f.add }}" style="background:#FF5A22;color:#fff;border:none;width:46px;height:46px;border-radius:14px;font-size:24px;cursor:pointer;line-height:1" style-hover="background:#e84a12">+</button>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- STORY / WHY (dark band) -->
+  <section style="background:#17181C;color:#fff;margin-top:clamp(34px,5vw,60px)">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(28px,4vw,52px);align-items:center">
+      <div style="position:relative">
+        <video autoplay="" muted="" loop="" playsinline="" style="width:100%;aspect-ratio:5/4;object-fit:cover;display:block;border-radius:24px">
+          <source src="video/hero.mp4" type="video/mp4">
+          <source src="video/hero.webm" type="video/webm">
+        </video>
+      </div>
+      <div>
+        <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Почему тамам</span>
+        <h2 class="disp" style="font-weight:800;font-size:clamp(28px,4vw,44px);margin:10px 0 0;line-height:1.04;letter-spacing:-1px">Готовим так,<br>как для своих</h2>
+        <p style="color:#a7abb3;font-size:16px;line-height:1.65;margin:16px 0 0;max-width:48ch">Никакой заморозки и полуфабрикатов. Рыбу привозим и разделываем каждое утро, тесто и соусы делаем на месте — и всё строго халяль.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px">
+          <sc-for list="{{ whyPoints }}" as="w" hint-placeholder-count="4">
+            <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px">
+              <div style="font-size:22px">{{ w.icon }}</div>
+              <div style="font-weight:800;font-size:15px;margin-top:8px">{{ w.title }}</div>
+              <div style="font-size:12.5px;color:#8b8f98;line-height:1.5;margin-top:3px">{{ w.text }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING CTA (dark, image right) -->
+  <section style="background:#17181C;color:#fff;border-top:1px solid rgba(255,255,255,.07)">
+    <div style="max-width:1240px;margin:0 auto;padding:0 24px clamp(40px,6vw,72px)">
+      <div style="background:linear-gradient(120deg,#FF5A22,#e84a12);border-radius:28px;padding:clamp(30px,5vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:center;overflow:hidden;position:relative">
+        <div style="position:relative;z-index:2">
+          <h2 class="disp" style="font-weight:800;font-size:clamp(28px,4vw,44px);margin:0;line-height:1.03;color:#fff">Соберётесь компанией?<br>Забронируйте стол</h2>
+          <p style="color:rgba(255,255,255,.9);font-size:16px;line-height:1.6;margin:14px 0 0;max-width:44ch">Уютный зал на 60 мест, детский уголок и терраса. Бронь занимает меньше минуты.</p>
+          <button onclick="{{ goBooking }}" style="margin-top:26px;background:#17181C;color:#fff;border:none;padding:16px 32px;border-radius:14px;font-weight:800;font-size:17px;cursor:pointer" style-hover="background:#000">Забронировать стол →</button>
+        </div>
+        <div style="position:relative;z-index:2">
+          <img src="images/interior.jpg" alt="Зал тамам food" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:20px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS (light) -->
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(36px,5vw,60px) 24px 20px">
+    <div style="text-align:center;max-width:600px;margin:0 auto 28px">
+      <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Отзывы</span>
+      <h2 class="disp" style="font-weight:800;font-size:clamp(30px,4.4vw,48px);margin:10px 0 0;letter-spacing:-1px">Гости о нас</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
+      <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="3">
+        <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:24px;padding:26px;display:flex;flex-direction:column;box-shadow:0 12px 34px -24px rgba(0,0,0,.4)">
+          <div style="color:#FF5A22;font-size:17px;letter-spacing:2px">{{ r.stars }}</div>
+          <p style="font-size:15.5px;line-height:1.6;color:#33353b;margin:14px 0 0;flex:1">«{{ r.text }}»</p>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:20px">
+            <span style="width:44px;height:44px;border-radius:50%;background:#17181C;color:#fff;display:grid;place-items:center;font-weight:800;font-size:16px">{{ r.initial }}</span>
+            <div style="line-height:1.3"><div style="font-weight:800;font-size:14px">{{ r.name }}</div><div style="font-size:12px;color:#8b8f98">{{ r.meta }}</div></div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- GALLERY (light) -->
+  <section style="max-width:1240px;margin:0 auto;padding:clamp(20px,4vw,40px) 24px clamp(40px,6vw,64px)">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <h2 class="disp" style="font-weight:800;font-size:clamp(30px,4.4vw,48px);margin:0;letter-spacing:-1px">Атмосфера тамам</h2>
+      <span style="font-size:14px;color:#8b8f98;font-weight:600">Наш зал, кухня и любимые блюда</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));grid-auto-rows:150px;gap:12px;margin-top:24px">
+      <img src="images/interior.jpg" alt="Интерьер" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px;grid-row:span 2">
+      <img src="images/dragon.jpg" alt="Запечённый ролл" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px">
+      <img src="images/mint.jpg" alt="Марокканский чай" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px">
+      <img src="images/baklava.jpg" alt="Пахлава" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px">
+      <img src="images/set_berega.jpg" alt="Сет роллов" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px;grid-column:span 2">
+      <img src="images/lemonade.jpg" alt="Лимонады" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px">
+      <img src="images/icecream.jpg" alt="Мороженое" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px">
+      <img src="images/pep.jpg" alt="Пицца Пепперони" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:18px">
+    </div>
+  </section>
+</div>
+</sc-if>
+
+<!-- ===================== MENU ===================== -->
+<sc-if value="{{ isMenu }}" hint-placeholder-val="{{ false }}">
+<section style="max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,48px) 24px clamp(40px,6vw,72px)">
+  <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Меню · всё халяль</span>
+  <h1 class="disp" style="font-weight:800;font-size:clamp(36px,5vw,58px);margin:10px 0 4px;letter-spacing:-1.5px">Наше меню</h1>
+  <p style="font-size:16px;color:#6b6f76;margin:0 0 20px">Роллы, пицца, напитки и десерты. Нажмите «+», чтобы добавить в корзину.</p>
+
+  <div style="display:flex;gap:9px;flex-wrap:wrap;position:sticky;top:74px;z-index:30;padding:12px 0;background:linear-gradient(#F4F3F0 72%,rgba(244,243,240,0))">
+    <sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
+      <button onclick="{{ c.select }}" style="{{ c.style }}">{{ c.name }}</button>
+    </sc-for>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:12px">
+    <sc-for list="{{ filteredMenu }}" as="m" hint-placeholder-count="8">
+      <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:22px;overflow:hidden;display:flex;flex-direction:column" style-hover="box-shadow:0 20px 40px -22px rgba(0,0,0,.4)">
+        <div style="position:relative">
+          <img src="{{ m.img }}" alt="{{ m.name }}" loading="lazy" decoding="async" style="width:100%;aspect-ratio:5/4;object-fit:cover;display:block;background:#ece9e3">
+          <sc-if value="{{ m.hot }}" hint-placeholder-val="{{ false }}">
+            <span style="position:absolute;top:11px;left:11px;background:#FF5A22;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:30px">Хит</span>
+          </sc-if>
+        </div>
+        <div style="padding:16px 17px;display:flex;flex-direction:column;flex:1">
+          <div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline">
+            <div style="font-weight:800;font-size:16.5px;line-height:1.2">{{ m.name }}</div>
+            <div style="font-size:12px;color:#8b8f98;white-space:nowrap;font-weight:600">{{ m.weight }}</div>
+          </div>
+          <div style="font-size:13px;color:#6b6f76;line-height:1.5;margin-top:5px;flex:1">{{ m.desc }}</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:15px">
+            <span class="disp" style="font-weight:800;font-size:23px">{{ m.priceStr }}</span>
+            <button onclick="{{ m.add }}" style="display:flex;align-items:center;gap:6px;background:#17181C;color:#fff;border:none;padding:11px 17px;border-radius:12px;font-weight:800;font-size:14px;cursor:pointer" style-hover="background:#FF5A22">В корзину</button>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+</sc-if>
+
+<!-- ===================== DELIVERY / CART ===================== -->
+<sc-if value="{{ isDelivery }}" hint-placeholder-val="{{ false }}">
+<section style="max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,48px) 24px clamp(40px,6vw,72px)">
+  <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Доставка · 60 минут</span>
+  <h1 class="disp" style="font-weight:800;font-size:clamp(36px,5vw,58px);margin:10px 0 22px;letter-spacing:-1.5px">Оформление заказа</h1>
+
+  <sc-if value="{{ orderDone }}" hint-placeholder-val="{{ false }}">
+    <div style="background:#fff;border:1px solid rgba(23,24,28,.08);border-radius:26px;padding:clamp(30px,5vw,56px);text-align:center;max-width:560px;margin:0 auto">
+      <div style="width:74px;height:74px;border-radius:50%;background:#FF5A22;color:#fff;display:grid;place-items:center;font-size:38px;margin:0 auto">✓</div>
+      <h2 class="disp" style="font-weight:800;font-size:32px;margin:20px 0 8px">Заказ принят!</h2>
+      <p style="font-size:16px;color:#6b6f76;line-height:1.6;margin:0">Спасибо, {{ orderName }}. Мы позвоним для подтверждения и привезём горячий заказ примерно через 60 минут.</p>
+      <button onclick="{{ goMenu }}" style="margin-top:26px;background:#FF5A22;color:#fff;border:none;padding:14px 28px;border-radius:14px;font-weight:800;font-size:15px;cursor:pointer" style-hover="background:#e84a12">Заказать ещё</button>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ showEmptyCart }}" hint-placeholder-val="{{ false }}">
+    <div style="background:#fff;border:1px dashed rgba(23,24,28,.2);border-radius:26px;padding:clamp(36px,6vw,64px);text-align:center;max-width:560px;margin:0 auto">
+      <div style="font-size:46px">🛒</div>
+      <h2 class="disp" style="font-weight:800;font-size:28px;margin:14px 0 6px">Корзина пока пуста</h2>
+      <p style="font-size:15px;color:#8b8f98;margin:0 0 22px">Загляните в меню и выберите роллы или пиццу.</p>
+      <button onclick="{{ goMenu }}" style="background:#FF5A22;color:#fff;border:none;padding:14px 28px;border-radius:14px;font-weight:800;font-size:15px;cursor:pointer" style-hover="background:#e84a12">Открыть меню →</button>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ showCart }}" hint-placeholder-val="{{ false }}">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <sc-for list="{{ cartItems }}" as="ci" hint-placeholder-count="2">
+        <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:18px;padding:12px;display:flex;gap:14px;align-items:center">
+          <img src="{{ ci.img }}" alt="{{ ci.name }}" style="width:76px;height:76px;flex-shrink:0;object-fit:cover;display:block;border-radius:14px">
+          <div style="flex:1;min-width:0">
+            <div style="font-weight:800;font-size:15.5px">{{ ci.name }}</div>
+            <div style="font-size:13px;color:#8b8f98">{{ ci.priceStr }} · {{ ci.weight }}</div>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:9px">
+              <button onclick="{{ ci.dec }}" style="width:30px;height:30px;border-radius:9px;border:1px solid rgba(23,24,28,.15);background:#fff;font-size:18px;cursor:pointer;line-height:1">−</button>
+              <span style="font-weight:800;min-width:20px;text-align:center">{{ ci.qty }}</span>
+              <button onclick="{{ ci.inc }}" style="width:30px;height:30px;border-radius:9px;border:1px solid rgba(23,24,28,.15);background:#fff;font-size:18px;cursor:pointer;line-height:1">+</button>
+              <button onclick="{{ ci.remove }}" style="margin-left:auto;background:none;border:none;color:#c0392b;font-size:13px;font-weight:700;cursor:pointer">Удалить</button>
+            </div>
+          </div>
+          <div class="disp" style="font-weight:800;font-size:20px;white-space:nowrap">{{ ci.lineStr }}</div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div style="background:#17181C;color:#fff;border-radius:24px;padding:24px;position:sticky;top:90px">
+      <h3 class="disp" style="font-weight:800;font-size:24px;margin:0 0 16px">Ваш заказ</h3>
+      <div style="display:flex;justify-content:space-between;font-size:14.5px;color:#a7abb3;margin-bottom:8px"><span>Блюда ({{ cartCount }})</span><span style="color:#fff">{{ subtotalStr }}</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:14.5px;color:#a7abb3;margin-bottom:8px"><span>Доставка</span><span style="color:#fff">{{ deliveryStr }}</span></div>
+      <div style="height:1px;background:rgba(255,255,255,.12);margin:12px 0"></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px"><span style="font-weight:800;font-size:16px">Итого</span><span class="disp" style="font-weight:800;font-size:28px;color:#FF5A22">{{ totalStr }}</span></div>
+
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <input value="{{ checkout.name }}" onchange="{{ cName }}" placeholder="Ваше имя" style="width:100%;padding:12px 14px;border:1px solid rgba(255,255,255,.15);border-radius:12px;font-size:15px;background:rgba(255,255,255,.06);color:#fff">
+        <input value="{{ checkout.phone }}" onchange="{{ cPhone }}" placeholder="Телефон" style="width:100%;padding:12px 14px;border:1px solid rgba(255,255,255,.15);border-radius:12px;font-size:15px;background:rgba(255,255,255,.06);color:#fff">
+        <input value="{{ checkout.address }}" onchange="{{ cAddr }}" placeholder="Адрес доставки" style="width:100%;padding:12px 14px;border:1px solid rgba(255,255,255,.15);border-radius:12px;font-size:15px;background:rgba(255,255,255,.06);color:#fff">
+        <textarea value="{{ checkout.comment }}" onchange="{{ cComment }}" placeholder="Комментарий к заказу" rows="2" style="width:100%;padding:12px 14px;border:1px solid rgba(255,255,255,.15);border-radius:12px;font-size:15px;background:rgba(255,255,255,.06);color:#fff;resize:vertical"></textarea>
+        <div style="display:flex;gap:8px">
+          <button onclick="{{ payCash }}" style="{{ payCashStyle }}">Наличными</button>
+          <button onclick="{{ payCard }}" style="{{ payCardStyle }}">Картой</button>
+        </div>
+      </div>
+      <sc-if value="{{ checkoutError }}" hint-placeholder-val="{{ false }}">
+        <div style="color:#ff9d85;font-size:13px;font-weight:600;margin-top:10px">Заполните имя, телефон и адрес.</div>
+      </sc-if>
+      <button onclick="{{ placeOrder }}" style="width:100%;margin-top:14px;background:#FF5A22;color:#fff;border:none;padding:15px;border-radius:14px;font-weight:800;font-size:16px;cursor:pointer" style-hover="background:#e84a12">Оформить за {{ totalStr }}</button>
+      <div style="font-size:12px;color:#8b8f98;text-align:center;margin-top:10px">Бесплатная доставка при заказе от 1500 ₽</div>
+    </div>
+  </div>
+  </sc-if>
+</section>
+</sc-if>
+
+<!-- ===================== BOOKING ===================== -->
+<sc-if value="{{ isBooking }}" hint-placeholder-val="{{ false }}">
+<section style="max-width:1100px;margin:0 auto;padding:clamp(28px,4vw,48px) 24px clamp(40px,6vw,72px)">
+  <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Бронирование</span>
+  <h1 class="disp" style="font-weight:800;font-size:clamp(36px,5vw,58px);margin:10px 0 22px;letter-spacing:-1.5px">Забронировать стол</h1>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start">
+    <div style="background:#fff;border:1px solid rgba(23,24,28,.08);border-radius:26px;padding:clamp(22px,3vw,32px)">
+      <sc-if value="{{ bookingDone }}" hint-placeholder-val="{{ false }}">
+        <div style="text-align:center;padding:14px 0">
+          <div style="width:70px;height:70px;border-radius:50%;background:#FF5A22;color:#fff;display:grid;place-items:center;font-size:36px;margin:0 auto">✓</div>
+          <h2 class="disp" style="font-weight:800;font-size:28px;margin:18px 0 8px">Стол забронирован</h2>
+          <p style="font-size:15.5px;color:#6b6f76;line-height:1.6;margin:0">{{ bookingSummary }}</p>
+          <p style="font-size:14px;color:#8b8f98;margin:12px 0 0">Мы перезвоним для подтверждения. Ждём вас, {{ bookingName }}!</p>
+          <button onclick="{{ resetBooking }}" style="margin-top:22px;background:transparent;border:1.5px solid rgba(23,24,28,.2);padding:12px 24px;border-radius:14px;font-weight:800;font-size:14px;cursor:pointer" style-hover="border-color:#17181C">Новая бронь</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{ bookingForm }}" hint-placeholder-val="{{ true }}">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div>
+            <label style="font-size:13px;font-weight:700;color:#6b6f76;display:block;margin-bottom:6px">Имя</label>
+            <input value="{{ booking.name }}" onchange="{{ bName }}" placeholder="Как к вам обращаться" style="width:100%;padding:13px 14px;border:1px solid rgba(23,24,28,.18);border-radius:12px;font-size:15px;background:#fff">
+          </div>
+          <div>
+            <label style="font-size:13px;font-weight:700;color:#6b6f76;display:block;margin-bottom:6px">Телефон</label>
+            <input value="{{ booking.phone }}" onchange="{{ bPhone }}" placeholder="+7 (___) ___-__-__" style="width:100%;padding:13px 14px;border:1px solid rgba(23,24,28,.18);border-radius:12px;font-size:15px;background:#fff">
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div>
+              <label style="font-size:13px;font-weight:700;color:#6b6f76;display:block;margin-bottom:6px">Дата</label>
+              <input type="date" value="{{ booking.date }}" onchange="{{ bDate }}" style="width:100%;padding:12px 14px;border:1px solid rgba(23,24,28,.18);border-radius:12px;font-size:15px;background:#fff">
+            </div>
+            <div>
+              <label style="font-size:13px;font-weight:700;color:#6b6f76;display:block;margin-bottom:6px">Время</label>
+              <select value="{{ booking.time }}" onchange="{{ bTime }}" style="width:100%;padding:12px 14px;border:1px solid rgba(23,24,28,.18);border-radius:12px;font-size:15px;background:#fff">
+                <sc-for list="{{ timeSlots }}" as="t" hint-placeholder-count="6">
+                  <option value="{{ t }}">{{ t }}</option>
+                </sc-for>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label style="font-size:13px;font-weight:700;color:#6b6f76;display:block;margin-bottom:6px">Гостей</label>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <sc-for list="{{ guestOptions }}" as="g" hint-placeholder-count="6">
+                <button onclick="{{ g.select }}" style="{{ g.style }}">{{ g.label }}</button>
+              </sc-for>
+            </div>
+          </div>
+          <div>
+            <label style="font-size:13px;font-weight:700;color:#6b6f76;display:block;margin-bottom:6px">Пожелания</label>
+            <textarea value="{{ booking.comment }}" onchange="{{ bComment }}" placeholder="Детский стул, у окна, день рождения…" rows="2" style="width:100%;padding:12px 14px;border:1px solid rgba(23,24,28,.18);border-radius:12px;font-size:15px;background:#fff;resize:vertical"></textarea>
+          </div>
+          <sc-if value="{{ bookingError }}" hint-placeholder-val="{{ false }}">
+            <div style="color:#c0392b;font-size:13px;font-weight:600">Укажите имя, телефон и дату.</div>
+          </sc-if>
+          <button onclick="{{ submitBooking }}" style="background:#FF5A22;color:#fff;border:none;padding:15px;border-radius:14px;font-weight:800;font-size:16px;cursor:pointer" style-hover="background:#e84a12">Забронировать</button>
+        </div>
+      </sc-if>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <img src="images/interior.jpg" alt="Зал и терраса" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:24px">
+      <div style="background:#17181C;color:#fff;border-radius:24px;padding:24px">
+        <h3 class="disp" style="font-weight:800;font-size:22px;margin:0 0 14px">Хорошо знать</h3>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;gap:12px"><span style="font-size:20px">🪑</span><span style="font-size:14.5px;color:#c9ccd2;line-height:1.5">Зал на 60 мест, терраса и детский уголок</span></div>
+          <div style="display:flex;gap:12px"><span style="font-size:20px">🕒</span><span style="font-size:14.5px;color:#c9ccd2;line-height:1.5">Бронь держим 15 минут после назначенного времени</span></div>
+          <div style="display:flex;gap:12px"><span style="font-size:20px">🎂</span><span style="font-size:14.5px;color:#c9ccd2;line-height:1.5">Праздники и банкеты — обсудим меню отдельно</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<!-- ===================== CONTACTS ===================== -->
+<sc-if value="{{ isContacts }}" hint-placeholder-val="{{ false }}">
+<section style="max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,48px) 24px clamp(40px,6vw,72px)">
+  <span style="font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800;color:#FF5A22">Контакты</span>
+  <h1 class="disp" style="font-weight:800;font-size:clamp(36px,5vw,58px);margin:10px 0 22px;letter-spacing:-1.5px">Как нас найти</h1>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:20px;padding:22px">
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#8b8f98;font-weight:800">Адрес</div>
+        <div style="font-size:19px;font-weight:800;margin-top:6px">ул. Восточная, 15</div>
+        <div style="font-size:14.5px;color:#6b6f76;margin-top:2px">2 минуты от метро, вход с улицы</div>
+      </div>
+      <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:20px;padding:22px">
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#8b8f98;font-weight:800">Телефон</div>
+        <a href="tel:+74951234567" style="font-size:19px;font-weight:800;margin-top:6px;color:#FF5A22;text-decoration:none;display:block">+7 (495) 123-45-67</a>
+        <div style="font-size:14.5px;color:#6b6f76;margin-top:2px">Доставка и бронь без выходных</div>
+      </div>
+      <div style="background:#fff;border:1px solid rgba(23,24,28,.06);border-radius:20px;padding:22px">
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#8b8f98;font-weight:800">Часы работы</div>
+        <div style="display:flex;justify-content:space-between;font-size:15px;margin-top:10px"><span style="color:#6b6f76">Пн — Чт</span><span style="font-weight:800">10:00 — 23:00</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:15px;margin-top:6px"><span style="color:#6b6f76">Пт — Вс</span><span style="font-weight:800">10:00 — 01:00</span></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button onclick="{{ goBooking }}" style="flex:1;background:#17181C;color:#fff;border:none;padding:14px;border-radius:14px;font-weight:800;font-size:15px;cursor:pointer;min-width:140px" style-hover="background:#000">Забронировать</button>
+        <button onclick="{{ goMenu }}" style="flex:1;background:transparent;border:1.5px solid rgba(23,24,28,.2);padding:14px;border-radius:14px;font-weight:800;font-size:15px;cursor:pointer;min-width:140px" style-hover="border-color:#17181C">Смотреть меню</button>
+      </div>
+    </div>
+    <div style="position:relative;border-radius:24px;overflow:hidden;min-height:440px;background:#e3e0da;border:1px solid rgba(23,24,28,.08)">
+      <iframe title="Карта — тамам food" src="https://www.openstreetmap.org/export/embed.html?bbox=52.2877%2C54.8953%2C52.3077%2C54.9073&amp;layer=mapnik&amp;marker=54.9013%2C52.2977" style="width:100%;height:100%;min-height:440px;border:0;display:block;filter:grayscale(.15) contrast(1.02)" loading="lazy"></iframe>
+      <div style="position:absolute;left:20px;bottom:20px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 16px 30px -14px rgba(0,0,0,.4);display:flex;align-items:center;gap:12px">
+        <span style="width:40px;height:40px;border-radius:12px;background:#FF5A22;color:#fff;display:grid;place-items:center;font-size:20px">📍</span>
+        <div style="line-height:1.3"><div style="font-weight:800;font-size:14px">тамам food</div><div style="font-size:12px;color:#8b8f98">ул. Восточная, 15</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer style="background:#17181C;color:#c9ccd2;margin-top:8px">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(38px,5vw,60px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px">
+    <div>
+      <div style="display:flex;align-items:center;gap:11px">
+        <img src="images/logo.png" alt="тамам food" style="width:46px;height:46px;border-radius:12px;object-fit:cover;display:block">
+        <span class="disp" style="font-weight:800;font-size:22px;color:#fff">тамам<span style="color:#FF5A22">food</span></span>
+      </div>
+      <p style="font-size:14px;line-height:1.6;color:#8b8f98;margin:16px 0 0;max-width:32ch">Халяльное кафе с роллами и пиццей. Готовим честно, доставляем горячим.</p>
+      <div style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#FF5A22;background:rgba(255,90,34,.13);padding:8px 13px;border-radius:30px">✓ 100% халяль</div>
+    </div>
+    <div>
+      <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6b6f76;font-weight:800;margin-bottom:14px">Разделы</div>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start">
+        <button onclick="{{ goHome }}" style="background:none;border:none;color:#c9ccd2;font-size:14.5px;cursor:pointer;padding:0" style-hover="color:#FF5A22">Главная</button>
+        <button onclick="{{ goMenu }}" style="background:none;border:none;color:#c9ccd2;font-size:14.5px;cursor:pointer;padding:0" style-hover="color:#FF5A22">Меню</button>
+        <button onclick="{{ goDelivery }}" style="background:none;border:none;color:#c9ccd2;font-size:14.5px;cursor:pointer;padding:0" style-hover="color:#FF5A22">Доставка</button>
+        <button onclick="{{ goBooking }}" style="background:none;border:none;color:#c9ccd2;font-size:14.5px;cursor:pointer;padding:0" style-hover="color:#FF5A22">Бронь стола</button>
+        <button onclick="{{ goContacts }}" style="background:none;border:none;color:#c9ccd2;font-size:14.5px;cursor:pointer;padding:0" style-hover="color:#FF5A22">Контакты</button>
+      </div>
+    </div>
+    <div>
+      <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6b6f76;font-weight:800;margin-bottom:14px">Контакты</div>
+      <div style="font-size:14.5px;line-height:1.7;color:#8b8f98">ул. Восточная, 15<br><a href="tel:+74951234567" style="color:#FF5A22;text-decoration:none">+7 (495) 123-45-67</a><br>Пн–Чт 10–23 · Пт–Вс 10–01</div>
+    </div>
+    <div>
+      <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6b6f76;font-weight:800;margin-bottom:14px">Мы в сети</div>
+      <div style="display:flex;gap:10px">
+        <a href="https://wa.me/74951234567" target="_blank" rel="noopener" aria-label="WhatsApp" style="width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.07);display:grid;place-items:center;color:#c9ccd2;text-decoration:none" style-hover="background:#25D366;color:#fff">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+        </a>
+        <a href="https://t.me/tamamfood" target="_blank" rel="noopener" aria-label="Telegram" style="width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.07);display:grid;place-items:center;color:#c9ccd2;text-decoration:none" style-hover="background:#229ED9;color:#fff">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.08);padding:18px 24px;text-align:center;font-size:12.5px;color:#6b6f76">© 2026 тамам food · Все блюда халяль</div>
+</footer>
+
+<!-- TOAST -->
+<sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:90;background:#17181C;color:#fff;padding:14px 22px;border-radius:14px;box-shadow:0 16px 34px -12px rgba(0,0,0,.6);font-weight:700;font-size:14.5px;display:flex;align-items:center;gap:10px;animation:toastIn .28s ease both">
+    <span style="color:#FF5A22;font-size:18px">✓</span>{{ toast }}
+  </div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="">
+class Component extends DCLogic {
+  state = {
+    page: 'home',
+    cat: 'Все',
+    cart: [],
+    toast: null,
+    booking: { name: '', phone: '', date: '', time: '19:00', guests: '2', comment: '' },
+    bookingDone: false,
+    bookingError: false,
+    checkout: { name: '', phone: '', address: '', comment: '', pay: 'Наличными' },
+    orderDone: false,
+    orderName: '',
+    checkoutError: false,
+  };
+
+  menu = [
+    { id: 'phil', cat: 'Роллы', name: 'Филадельфия', desc: 'Лосось, сливочный сыр, огурец, нори', price: 590, weight: '250 г', hot: true },
+    { id: 'cali', cat: 'Роллы', name: 'Калифорния', desc: 'Краб, авокадо, огурец, икра тобико', price: 470, weight: '240 г', hot: true },
+    { id: 'baked', cat: 'Роллы', name: 'Запечённый с курицей', desc: 'Халяль-курица, сыр, соус спайси', price: 420, weight: '260 г' },
+    { id: 'dragon', cat: 'Роллы', name: 'Запечённый спайси', desc: 'Лосось, сливочный сыр, острый соус, тобико', price: 620, weight: '270 г' },
+    { id: 'tempura', cat: 'Роллы', name: 'Темпура с креветкой', desc: 'Хрустящий ролл, тигровая креветка', price: 640, weight: '255 г' },
+    { id: 'veg', cat: 'Роллы', name: 'Хрустящий с курицей', desc: 'Курица в панировке, сыр, унаги-соус, зелёный лук', price: 480, weight: '260 г' },
+
+    { id: 'marg', cat: 'Пицца', name: 'Маргарита', desc: 'Томаты, моцарелла, свежий базилик', price: 520, weight: '480 г', hot: true },
+    { id: 'pep', cat: 'Пицца', name: 'Пепперони', desc: 'Халяль-пепперони из говядины, моцарелла', price: 650, weight: '520 г', hot: true },
+    { id: 'cheese', cat: 'Пицца', name: 'Четыре сыра', desc: 'Моцарелла, чеддер, пармезан, сулугуни', price: 690, weight: '500 г' },
+    { id: 'bbq', cat: 'Пицца', name: 'Курица барбекю', desc: 'Халяль-курица, соус BBQ, лук, перец', price: 680, weight: '540 г' },
+    { id: 'meat', cat: 'Пицца', name: 'Цезарь с курицей', desc: 'Халяль-курица, айсберг, черри, соус цезарь', price: 690, weight: '520 г' },
+    { id: 'vegpizza', cat: 'Пицца', name: 'Грибная', desc: 'Шампиньоны, сливочный соус, моцарелла, кукуруза', price: 560, weight: '500 г' },
+
+    { id: 'set_berega', cat: 'Сеты', name: 'Сет «Два берега»', desc: 'Филадельфия, Калифорния, запечённый ролл — 40 кусочков', price: 1150, weight: '1180 г', hot: true },
+    { id: 'set_tempura', cat: 'Сеты', name: 'Сет «Темпура трио»', desc: 'Три хрустящих темпура-ролла с креветкой и лососем', price: 1550, weight: '1220 г', hot: true },
+    { id: 'set_vostorg', cat: 'Сеты', name: 'Сет «Горячий восторг»', desc: 'Запечённые роллы с курицей, лососем и сыром', price: 1090, weight: '1050 г' },
+    { id: 'set_prazdnik', cat: 'Сеты', name: 'Сет «Праздник вкуса»', desc: 'Большой сет на компанию — 56 кусочков', price: 1900, weight: '1560 г' },
+
+    { id: 'mint', cat: 'Напитки', name: 'Марокканский чай', desc: 'Зелёный чай со свежей мятой', price: 220, weight: '400 мл' },
+    { id: 'lemonade', cat: 'Напитки', name: 'Лимонад тамам', desc: 'Цитрус, розмарин, лёд', price: 280, weight: '400 мл' },
+    { id: 'latte', cat: 'Напитки', name: 'Латте', desc: 'Эспрессо и бархатное молоко', price: 240, weight: '300 мл' },
+    { id: 'fresh', cat: 'Напитки', name: 'Апельсиновый фреш', desc: 'Свежевыжатый, без сахара', price: 320, weight: '300 мл' },
+
+    { id: 'baklava', cat: 'Десерты', name: 'Пахлава', desc: 'Медовая, с грецким орехом и фисташкой', price: 260, weight: '160 г', hot: true },
+    { id: 'cheesecake', cat: 'Десерты', name: 'Чизкейк', desc: 'Нежный, на песочной основе', price: 330, weight: '150 г' },
+    { id: 'medovik', cat: 'Десерты', name: 'Медовик', desc: 'Тонкие коржи и сметанный крем', price: 290, weight: '170 г' },
+    { id: 'icecream', cat: 'Десерты', name: 'Мороженое', desc: 'Пломбир, топпинг на выбор', price: 190, weight: '120 г' },
+  ];
+
+  imgUrls = (function(){ var R = window.__resources || {}; return {
+    phil: R.phil, cali: R.cali, baked: R.baked, dragon: R.dragon, tempura: R.tempura, veg: R.veg,
+    marg: R.marg, pep: R.pep, cheese: R.cheese, bbq: R.bbq, meat: R.meat, vegpizza: R.vegpizza,
+    set_berega: R.set_berega, set_tempura: R.set_tempura, set_vostorg: R.set_vostorg, set_prazdnik: R.set_prazdnik,
+    ayran: R.lemonade, mint: R.mint, lemonade: R.lemonade, latte: R.mint, fresh: R.fresh,
+    baklava: R.baklava, cheesecake: R.medovik, medovik: R.medovik, icecream: R.icecream,
+  }; })();
+
+  reviews = [
+    { name: 'Алина Р.', meta: 'Заказывала доставку', stars: '★★★★★', text: 'Роллы приехали за 45 минут, всё свежее и очень вкусное. Приятно, что кухня халяль — заказываю теперь только тут.', initial: 'А' },
+    { name: 'Тимур К.', meta: 'Ужин с семьёй', stars: '★★★★★', text: 'Забронировали стол на день рождения, посадили у окна, принесли свечку в пахлаву. Атмосфера тёплая, дети в восторге.', initial: 'Т' },
+    { name: 'Марина С.', meta: 'Постоянный гость', stars: '★★★★★', text: 'Пепперони из говядины — лучшая в городе. Тесто тонкое, начинки не жалеют. Персонал вежливый и быстрый.', initial: 'М' },
+  ];
+
+  valueProps = [
+    { icon: '🌙', title: 'Только халяль', text: 'Проверенные поставщики и сертификат на всё мясо' },
+    { icon: '🚴', title: 'Доставка 60 мин', text: 'Горячо и вовремя по всему городу' },
+    { icon: '👨‍🍳', title: 'Своими руками', text: 'Тесто, соусы и роллы готовим на месте' },
+    { icon: '🐟', title: 'Свежая рыба', text: 'Привозим и разделываем каждое утро' },
+  ];
+
+  whyPoints = [
+    { icon: '❄️', title: 'Без заморозки', text: 'Только свежие продукты' },
+    { icon: '🔥', title: 'Своя печь', text: 'Пицца на дровах' },
+    { icon: '🥢', title: 'Мастер-сушисты', text: 'Опыт больше 10 лет' },
+    { icon: '📦', title: 'Крафт-упаковка', text: 'Едет горячим и целым' },
+  ];
+
+  timeSlots = ['12:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00','21:00','22:00'];
+
+  fmt(n) { return n.toLocaleString('ru-RU') + ' ₽'; }
+
+  go(page) {
+    this.setState({ page });
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+  }
+
+  showToast(msg) {
+    this.setState({ toast: msg });
+    clearTimeout(this._t);
+    this._t = setTimeout(() => this.setState({ toast: null }), 2200);
+  }
+
+  addToCart(id) {
+    this.setState(s => {
+      const ex = s.cart.find(c => c.id === id);
+      const cart = ex
+        ? s.cart.map(c => c.id === id ? { ...c, qty: c.qty + 1 } : c)
+        : [...s.cart, { id, qty: 1 }];
+      return { cart };
+    });
+    const item = this.menu.find(m => m.id === id);
+    this.showToast((item ? item.name : 'Блюдо') + ' — в корзине');
+  }
+
+  changeQty(id, d) {
+    this.setState(s => {
+      let cart = s.cart.map(c => c.id === id ? { ...c, qty: c.qty + d } : c).filter(c => c.qty > 0);
+      return { cart };
+    });
+  }
+
+  removeItem(id) { this.setState(s => ({ cart: s.cart.filter(c => c.id !== id) })); }
+
+  navStyle(active) {
+    const base = 'background:none;border:none;padding:9px 14px;border-radius:10px;cursor:pointer;font-weight:700;font-size:15px;';
+    return active ? base + 'color:#FF5A22' : base + 'color:rgba(255,255,255,.7)';
+  }
+
+  catStyle(active) {
+    const base = 'padding:10px 18px;border-radius:12px;cursor:pointer;font-weight:800;font-size:14px;';
+    return active
+      ? base + 'background:#17181C;color:#fff;border:1px solid #17181C'
+      : base + 'background:#fff;color:#17181C;border:1px solid rgba(23,24,28,.14)';
+  }
+
+  guestStyle(active) {
+    const base = 'width:46px;height:44px;border-radius:12px;cursor:pointer;font-weight:800;font-size:15px;';
+    return active
+      ? base + 'background:#FF5A22;color:#fff;border:1px solid #FF5A22'
+      : base + 'background:#fff;color:#17181C;border:1px solid rgba(23,24,28,.18)';
+  }
+
+  payStyle(active) {
+    const base = 'flex:1;padding:11px;border-radius:12px;cursor:pointer;font-weight:800;font-size:14px;';
+    return active
+      ? base + 'background:#FF5A22;color:#fff;border:1px solid #FF5A22'
+      : base + 'background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.18)';
+  }
+
+  submitBooking() {
+    const b = this.state.booking;
+    if (!b.name.trim() || !b.phone.trim() || !b.date) { this.setState({ bookingError: true }); return; }
+    this.setState({ bookingDone: true, bookingError: false });
+  }
+
+  placeOrder() {
+    const c = this.state.checkout;
+    if (!c.name.trim() || !c.phone.trim() || !c.address.trim()) { this.setState({ checkoutError: true }); return; }
+    this.setState({ orderDone: true, orderName: c.name, checkoutError: false, cart: [] });
+  }
+
+  renderVals() {
+    const s = this.state;
+    const byId = {};
+    this.menu.forEach(m => byId[m.id] = m);
+
+    const cartItems = s.cart.map(c => {
+      const m = byId[c.id];
+      return {
+        ...m, qty: c.qty,
+        slotId: 'menu-' + m.id,
+        img: this.imgUrls[m.id],
+        priceStr: this.fmt(m.price),
+        lineStr: this.fmt(m.price * c.qty),
+        inc: () => this.changeQty(m.id, 1),
+        dec: () => this.changeQty(m.id, -1),
+        remove: () => this.removeItem(m.id),
+      };
+    });
+    const cartCount = s.cart.reduce((a, c) => a + c.qty, 0);
+    const subtotal = cartItems.reduce((a, c) => a + c.price * c.qty, 0);
+    const deliveryFee = subtotal >= 1500 || subtotal === 0 ? 0 : 149;
+    const total = subtotal + deliveryFee;
+
+    const filteredMenu = this.menu
+      .filter(m => s.cat === 'Все' || m.cat === s.cat)
+      .map(m => ({
+        ...m,
+        slotId: 'menu-' + m.id,
+        img: this.imgUrls[m.id],
+        priceStr: this.fmt(m.price),
+        add: () => this.addToCart(m.id),
+      }));
+
+    const cats = ['Все', 'Роллы', 'Пицца', 'Сеты', 'Напитки', 'Десерты'].map(name => ({
+      name,
+      style: this.catStyle(s.cat === name),
+      select: () => this.setState({ cat: name }),
+    }));
+
+    const featured = ['phil', 'pep', 'baklava'].map(id => {
+      const m = byId[id];
+      return {
+        ...m, slotId: 'feat-' + m.id, img: this.imgUrls[m.id], priceStr: this.fmt(m.price),
+        tag: m.cat === 'Роллы' ? 'Хит роллов' : m.cat === 'Пицца' ? 'Хит пиццы' : 'Хит десертов',
+        add: () => this.addToCart(m.id),
+      };
+    });
+
+    const guestOptions = ['1', '2', '3', '4', '5', '6+'].map(label => ({
+      label,
+      style: this.guestStyle(s.booking.guests === label),
+      select: () => this.setState(st => ({ booking: { ...st.booking, guests: label } })),
+    }));
+
+    const setB = f => e => this.setState(st => ({ booking: { ...st.booking, [f]: e.target.value } }));
+    const setC = f => e => this.setState(st => ({ checkout: { ...st.checkout, [f]: e.target.value } }));
+
+    const dateStr = s.booking.date
+      ? new Date(s.booking.date + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })
+      : '';
+
+    return {
+      isHome: s.page === 'home', isMenu: s.page === 'menu', isDelivery: s.page === 'delivery',
+      isBooking: s.page === 'booking', isContacts: s.page === 'contacts',
+
+      goHome: () => this.go('home'), goMenu: () => this.go('menu'),
+      goDelivery: () => this.go('delivery'), goBooking: () => this.go('booking'),
+      goContacts: () => this.go('contacts'),
+
+      navHomeStyle: this.navStyle(s.page === 'home'),
+      navMenuStyle: this.navStyle(s.page === 'menu'),
+      navBookingStyle: this.navStyle(s.page === 'booking'),
+      navContactsStyle: this.navStyle(s.page === 'contacts'),
+
+      hasCart: cartCount > 0, cartCount,
+      valueProps: this.valueProps, whyPoints: this.whyPoints, featured, reviews: this.reviews,
+
+      cats, filteredMenu,
+
+      cartItems, subtotalStr: this.fmt(subtotal),
+      deliveryStr: deliveryFee === 0 ? 'бесплатно' : this.fmt(deliveryFee),
+      totalStr: this.fmt(total),
+      orderDone: s.orderDone, orderName: s.orderName,
+      showEmptyCart: !s.orderDone && s.cart.length === 0,
+      showCart: !s.orderDone && s.cart.length > 0,
+      checkout: s.checkout, checkoutError: s.checkoutError,
+      cName: setC('name'), cPhone: setC('phone'), cAddr: setC('address'), cComment: setC('comment'),
+      payCash: () => this.setState(st => ({ checkout: { ...st.checkout, pay: 'Наличными' } })),
+      payCard: () => this.setState(st => ({ checkout: { ...st.checkout, pay: 'Картой' } })),
+      payCashStyle: this.payStyle(s.checkout.pay === 'Наличными'),
+      payCardStyle: this.payStyle(s.checkout.pay === 'Картой'),
+      placeOrder: () => this.placeOrder(),
+
+      booking: s.booking, timeSlots: this.timeSlots, guestOptions,
+      bName: setB('name'), bPhone: setB('phone'), bDate: setB('date'), bTime: setB('time'), bComment: setB('comment'),
+      bookingForm: !s.bookingDone, bookingDone: s.bookingDone, bookingError: s.bookingError,
+      bookingName: s.booking.name,
+      bookingSummary: dateStr ? (dateStr + ', ' + s.booking.time + ' · ' + s.booking.guests + ' гост.') : '',
+      submitBooking: () => this.submitBooking(),
+      resetBooking: () => this.setState({ bookingDone: false, booking: { name: '', phone: '', date: '', time: '19:00', guests: '2', comment: '' } }),
+
+      toast: s.toast,
+    };
+  }
+}
+</script>
+
+
+</body></html>
